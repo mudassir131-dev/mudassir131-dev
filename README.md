@@ -61,20 +61,8 @@
 
 <br/>
 
-<table width="100%">
-  <tr>
-    <td width="45%" valign="middle" align="center">
-      <h3 align="center">𝕸𝖞 𝕿𝖊𝖈𝖍 𝕾𝖙𝖆𝖈𝖐</h3>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,firebase,fastapi,laravel,mysql,kotlin,flutter,git,github,vercel,figma&perline=6&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, Firebase, FastAPI, Laravel, MySQL, Kotlin, Flutter, Git, GitHub, Vercel, Figma" />
-      </p>
-    </td>
-    <td width="55%" valign="middle" align="center">
-      <p align="center">
-        <a href="https://github.com/mudassir131-dev">
-          <img src="https://streak-stats.demolab.com/?user=mudassir131-dev&background=0D1117&border=3F3F46&ring=E5E7EB&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D4D4D8&sideLabels=A1A1AA&dates=71717A&stroke=3F3F46&border_radius=6" width="100%" alt="Mudassir GitHub Streak" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
+<h3 align="center">𝕸𝖞 𝕿𝖊𝖈𝖍 𝕾𝖙𝖆𝖈𝖐</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,firebase,fastapi,laravel,mysql,kotlin,flutter,git,github,vercel,figma&perline=9&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, Firebase, FastAPI, Laravel, MySQL, Kotlin, Flutter, Git, GitHub, Vercel, Figma" />
+</p>
