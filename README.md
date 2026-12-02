@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/ghost-banner.svg" width="100%" alt="مــدثــر" />
+  <img src="./assets/ghost-banner-clean.svg" width="100%" alt="مــدثــر" />
 </p>
 
 <p align="center">
