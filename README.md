@@ -139,8 +139,8 @@
 
 <p align="right">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/spider-corner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/spider-corner-light.svg" />
-    <img src="./assets/spider-corner-dark.svg" width="210" alt="Animated Corner Spider and Web" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/spider-exact-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/spider-exact-light.png" />
+    <img src="./assets/spider-exact-dark.png" width="175" alt="Corner Spider and Web" />
   </picture>
 </p>
