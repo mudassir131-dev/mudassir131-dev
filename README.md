@@ -51,11 +51,11 @@
 
 <br/>
 
-<h3 align="center">My Contributions</h3>
+<h3 align="center">𝕸𝖞 𝕮𝖔𝖓𝖙𝖗𝖎𝖇𝖚𝖙𝖎𝖔𝖓𝖘</h3>
 
 <p align="center">
   <a href="https://github.com/mudassir131-dev">
-    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mudassir131-dev&bg_color=0D1117&color=E5E7EB&line=D4D4D8&point=FFFFFF&area=true&area_color=52525B&title_color=FFFFFF&custom_title=My%20Contributions&hide_border=false&border_color=3F3F46" width="100%" alt="Mudassir GitHub Contribution Graph" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mudassir131-dev&bg_color=00000000&color=D4D4D8&line=F4F4F5&point=FFFFFF&area=true&area_color=3F3F46&hide_title=true&hide_border=true" width="100%" alt="Mudassir GitHub Contribution Graph" />
   </a>
 </p>
 
@@ -64,7 +64,7 @@
 <table width="100%">
   <tr>
     <td width="45%" valign="middle" align="center">
-      <h3 align="center">My Tech Stack</h3>
+      <h3 align="center">𝕸𝖞 𝕿𝖊𝖈𝖍 𝕾𝖙𝖆𝖈𝖐</h3>
       <p align="center">
         <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,firebase,fastapi,laravel,mysql,kotlin,flutter,git,github,vercel,figma&perline=6&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, Firebase, FastAPI, Laravel, MySQL, Kotlin, Flutter, Git, GitHub, Vercel, Figma" />
       </p>
