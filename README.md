@@ -3,19 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mudassir131-dev?tab=repositories">
-    <img src="https://img.shields.io/github/stars/mudassir131-dev?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&logoColor=FFFFFF&label=STARS&labelColor=27272A&color=0D1117" alt="GitHub Stars" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/mudassir131-dev/nocturne/network/members">
-    <img src="https://img.shields.io/github/forks/mudassir131-dev/nocturne?style=for-the-badge&logo=git&logoColor=FFFFFF&label=FORKS&labelColor=27272A&color=0D1117" alt="GitHub Forks" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/mudassir131-dev?tab=followers">
-    <img src="https://img.shields.io/github/followers/mudassir131-dev?style=for-the-badge&logo=github&logoColor=FFFFFF&label=FOLLOWERS&labelColor=27272A&color=0D1117" alt="GitHub Followers" />
-  </a>
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=mudassir131-dev&label=PROFILE+VIEWS&color=27272A&style=for-the-badge" alt="Profile Views" />
+  <br/>
+  <b>“𝕮𝖔𝖓𝖘𝖙𝖆𝖓𝖙𝖑𝖞 𝖙𝖍𝖎𝖓𝖐 𝖆𝖇𝖔𝖚𝖙 𝖍𝖔𝖜 𝖞𝖔𝖚 𝖈𝖔𝖚𝖑𝖉 𝖇𝖊 𝖉𝖔𝖎𝖓𝖌 𝖙𝖍𝖎𝖓𝖌𝖘 𝖇𝖊𝖙𝖙𝖊𝖗.”</b><br/>
+  <sub>― 𝕰𝖑𝖔𝖓 𝕸𝖚𝖘𝖐</sub>
 </p>
 
 <br/>
