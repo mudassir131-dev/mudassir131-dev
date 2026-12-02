@@ -16,9 +16,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/who-am-i-section.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/who-am-i-dark-bg.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/who-am-i-section-light.svg" />
-    <img src="./assets/who-am-i-section.svg" width="100%" alt="Who Am I — Mudassir" />
+    <img src="./assets/who-am-i-dark-bg.svg" width="100%" alt="Who Am I — Mudassir" />
   </picture>
 </p>
 
@@ -47,8 +47,11 @@
 </p>
 
 <p align="center">
-  <b>“𝕴𝖓 𝖙𝖍𝖊 𝖇𝖊𝖌𝖎𝖓𝖓𝖊𝖗'𝖘 𝖒𝖎𝖓𝖉, 𝖙𝖍𝖊𝖗𝖊 𝖆𝖗𝖊 𝖒𝖆𝖓𝖞 𝖕𝖔𝖘𝖘𝖎𝖇𝖎𝖑𝖎𝖙𝖎𝖊𝖘; 𝖎𝖓 𝖙𝖍𝖊 𝖊𝖝𝖕𝖊𝖗𝖙'𝖘 𝖒𝖎𝖓𝖉, 𝖙𝖍𝖊𝖗𝖊 𝖆𝖗𝖊 𝖋𝖊𝖜.”</b><br/>
-  <sub>― 𝕾𝖍𝖚𝖓𝖗𝖞𝖚 𝕾𝖚𝖟𝖚𝖐𝖎, 𝖅𝖊𝖓 𝕸𝖔𝖓𝖐 𝖆𝖓𝖉 𝕿𝖊𝖆𝖈𝖍𝖊𝖗</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-suzuki-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/quote-suzuki-light.svg" />
+    <img src="./assets/quote-suzuki-dark.svg" width="100%" alt="In the beginner's mind, there are many possibilities; in the expert's mind, there are few. — Shunryu Suzuki" />
+  </picture>
 </p>
 
 <br/>
