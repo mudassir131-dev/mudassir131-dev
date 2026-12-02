@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="مــدثــر" />
+  <img src="./assets/ghost-banner.svg" width="100%" alt="مــدثــر" />
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 
 <br/>
 
-<img align="left" src="./assets/who-am-i.svg" width="260" alt="Ghost Glitch Scanning Graphic" />
+<img align="left" src="./assets/ghost-glitch.svg" width="260" alt="Ghost Glitch Scanning Graphic" />
 
 <br/><br/><br/><br/>
 
