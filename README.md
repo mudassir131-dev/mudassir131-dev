@@ -64,5 +64,17 @@
 <h3 align="center">𝕸𝖞 𝕿𝖊𝖈𝖍 𝕾𝖙𝖆𝖈𝖐</h3>
 
 <p align="center">
-  <img src="./assets/tech-stack-gothic.svg" width="520" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, Firebase, FastAPI, Laravel, MySQL, Kotlin, Flutter, Git, GitHub, Vercel, Figma" />
+  <img src="https://cdn.simpleicons.org/javascript/E5E7EB" width="38" height="38" alt="JavaScript" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/html5/E5E7EB" width="38" height="38" alt="HTML5" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/css/E5E7EB" width="38" height="38" alt="CSS3" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/react/E5E7EB" width="38" height="38" alt="React" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nextdotjs/E5E7EB" width="38" height="38" alt="Next.js" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nodedotjs/E5E7EB" width="38" height="38" alt="Node.js" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mysql/E5E7EB" width="38" height="38" alt="MySQL" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mongodb/E5E7EB" width="38" height="38" alt="MongoDB" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/git/E5E7EB" width="38" height="38" alt="Git" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/github/E5E7EB" width="38" height="38" alt="GitHub" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/kotlin/E5E7EB" width="38" height="38" alt="Kotlin" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/firebase/E5E7EB" width="38" height="38" alt="Firebase" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/python/E5E7EB" width="38" height="38" alt="Python" />
 </p>
