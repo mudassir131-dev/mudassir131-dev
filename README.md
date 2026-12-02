@@ -16,13 +16,11 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/who-am-i-center-dark-v2.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/who-am-i-center-light-v2.svg" />
-    <img src="./assets/who-am-i-center-dark-v2.svg" width="100%" alt="Who Am I — Mudassir" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/who-am-i-center-dark-v3.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/who-am-i-center-light-v3.svg" />
+    <img src="./assets/who-am-i-center-dark-v3.svg" width="100%" alt="Who Am I — Mudassir" />
   </picture>
 </p>
-
-<br/>
 
 <h4 align="center">𝖄𝖔𝖚 𝖈𝖆𝖓 𝖈𝖑𝖎𝖈𝖐 𝖍𝖊𝖗𝖊</h4>
 
@@ -67,10 +65,80 @@
 
 <br/>
 
+<h3 align="center">𝕸𝖞 𝕿𝖊𝖈𝖍 𝕾𝖙𝖆𝖈𝖐</h3>
+
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-stack-light.svg" />
-    <img src="./assets/footer-stack-dark.svg" width="100%" alt="My Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/javascript/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/javascript/111116" />
+    <img src="https://cdn.simpleicons.org/javascript/E5E7EB" width="38" height="38" alt="JavaScript" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/html5/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/html5/111116" />
+    <img src="https://cdn.simpleicons.org/html5/E5E7EB" width="38" height="38" alt="HTML5" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/css/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/css/111116" />
+    <img src="https://cdn.simpleicons.org/css/E5E7EB" width="38" height="38" alt="CSS3" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/react/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/react/111116" />
+    <img src="https://cdn.simpleicons.org/react/E5E7EB" width="38" height="38" alt="React" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/nextdotjs/111116" />
+    <img src="https://cdn.simpleicons.org/nextdotjs/E5E7EB" width="38" height="38" alt="Next.js" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nodedotjs/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/nodedotjs/111116" />
+    <img src="https://cdn.simpleicons.org/nodedotjs/E5E7EB" width="38" height="38" alt="Node.js" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/mysql/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/mysql/111116" />
+    <img src="https://cdn.simpleicons.org/mysql/E5E7EB" width="38" height="38" alt="MySQL" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/mongodb/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/mongodb/111116" />
+    <img src="https://cdn.simpleicons.org/mongodb/E5E7EB" width="38" height="38" alt="MongoDB" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/git/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/git/111116" />
+    <img src="https://cdn.simpleicons.org/git/E5E7EB" width="38" height="38" alt="Git" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/111116" />
+    <img src="https://cdn.simpleicons.org/github/E5E7EB" width="38" height="38" alt="GitHub" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/kotlin/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/kotlin/111116" />
+    <img src="https://cdn.simpleicons.org/kotlin/E5E7EB" width="38" height="38" alt="Kotlin" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/firebase/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/firebase/111116" />
+    <img src="https://cdn.simpleicons.org/firebase/E5E7EB" width="38" height="38" alt="Firebase" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/python/111116" />
+    <img src="https://cdn.simpleicons.org/python/E5E7EB" width="38" height="38" alt="Python" />
+  </picture>
+</p>
+
+<p align="right">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/spider-80-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/spider-80-light.png" />
+    <img src="./assets/spider-80-dark.png" width="165" alt="Corner Spider and Web" />
   </picture>
 </p>
