@@ -22,6 +22,8 @@
 
 <img align="left" src="./assets/who-am-i.svg" width="320" alt="Mudassir Monochrome Emblem" />
 
+<br/><br/><br/>
+
 <h3 align="center">Who Am I?</h3>
 
 21-year-old full-stack developer with 1+ years of experience in web development and web design. I am currently studying Information Technology at Kashmir Government Polytechnic College, Srinagar, and I also contribute to open-source projects on GitHub. I enjoy building clean, responsive, and user-friendly websites that combine strong design with reliable functionality.
