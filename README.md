@@ -11,7 +11,11 @@
 <br/>
 
 <p align="center">
-  <img src="./assets/who-am-i-section.svg" width="100%" alt="Who Am I — Mudassir" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/who-am-i-section.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/who-am-i-section-light.svg" />
+    <img src="./assets/who-am-i-section.svg" width="100%" alt="Who Am I — Mudassir" />
+  </picture>
 </p>
 
 <br/>
@@ -49,7 +53,11 @@
 
 <p align="center">
   <a href="https://github.com/mudassir131-dev">
-    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mudassir131-dev&bg_color=00000000&color=D4D4D8&line=F4F4F5&point=FFFFFF&area=true&area_color=3F3F46&hide_title=true&hide_border=true" width="100%" alt="Mudassir GitHub Contribution Graph" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mudassir131-dev&bg_color=00000000&color=D4D4D8&line=F4F4F5&point=FFFFFF&area=true&area_color=3F3F46&hide_title=true&hide_border=true" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mudassir131-dev&bg_color=00000000&color=27272A&line=09090B&point=09090B&area=true&area_color=A1A1AA&hide_title=true&hide_border=true" />
+      <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mudassir131-dev&bg_color=00000000&color=D4D4D8&line=F4F4F5&point=FFFFFF&area=true&area_color=3F3F46&hide_title=true&hide_border=true" width="100%" alt="Mudassir GitHub Contribution Graph" />
+    </picture>
   </a>
 </p>
 
@@ -58,17 +66,69 @@
 <h3 align="center">𝕸𝖞 𝕿𝖊𝖈𝖍 𝕾𝖙𝖆𝖈𝖐</h3>
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/javascript/E5E7EB" width="38" height="38" alt="JavaScript" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/html5/E5E7EB" width="38" height="38" alt="HTML5" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/css/E5E7EB" width="38" height="38" alt="CSS3" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/react/E5E7EB" width="38" height="38" alt="React" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/nextdotjs/E5E7EB" width="38" height="38" alt="Next.js" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/nodedotjs/E5E7EB" width="38" height="38" alt="Node.js" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/mysql/E5E7EB" width="38" height="38" alt="MySQL" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/mongodb/E5E7EB" width="38" height="38" alt="MongoDB" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/git/E5E7EB" width="38" height="38" alt="Git" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/github/E5E7EB" width="38" height="38" alt="GitHub" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/kotlin/E5E7EB" width="38" height="38" alt="Kotlin" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/firebase/E5E7EB" width="38" height="38" alt="Firebase" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/python/E5E7EB" width="38" height="38" alt="Python" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/javascript/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/javascript/111116" />
+    <img src="https://cdn.simpleicons.org/javascript/E5E7EB" width="38" height="38" alt="JavaScript" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/html5/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/html5/111116" />
+    <img src="https://cdn.simpleicons.org/html5/E5E7EB" width="38" height="38" alt="HTML5" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/css/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/css/111116" />
+    <img src="https://cdn.simpleicons.org/css/E5E7EB" width="38" height="38" alt="CSS3" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/react/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/react/111116" />
+    <img src="https://cdn.simpleicons.org/react/E5E7EB" width="38" height="38" alt="React" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/nextdotjs/111116" />
+    <img src="https://cdn.simpleicons.org/nextdotjs/E5E7EB" width="38" height="38" alt="Next.js" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nodedotjs/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/nodedotjs/111116" />
+    <img src="https://cdn.simpleicons.org/nodedotjs/E5E7EB" width="38" height="38" alt="Node.js" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/mysql/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/mysql/111116" />
+    <img src="https://cdn.simpleicons.org/mysql/E5E7EB" width="38" height="38" alt="MySQL" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/mongodb/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/mongodb/111116" />
+    <img src="https://cdn.simpleicons.org/mongodb/E5E7EB" width="38" height="38" alt="MongoDB" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/git/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/git/111116" />
+    <img src="https://cdn.simpleicons.org/git/E5E7EB" width="38" height="38" alt="Git" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/111116" />
+    <img src="https://cdn.simpleicons.org/github/E5E7EB" width="38" height="38" alt="GitHub" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/kotlin/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/kotlin/111116" />
+    <img src="https://cdn.simpleicons.org/kotlin/E5E7EB" width="38" height="38" alt="Kotlin" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/firebase/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/firebase/111116" />
+    <img src="https://cdn.simpleicons.org/firebase/E5E7EB" width="38" height="38" alt="Firebase" />
+  </picture>&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/E5E7EB" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/python/111116" />
+    <img src="https://cdn.simpleicons.org/python/E5E7EB" width="38" height="38" alt="Python" />
+  </picture>
 </p>
