@@ -22,27 +22,19 @@
 
 <br/>
 
-<h4 align="center">You can click here</h4>
+<h4 align="center">𝖄𝖔𝖚 𝖈𝖆𝖓 𝖈𝖑𝖎𝖈𝖐 𝖍𝖊𝖗𝖊</h4>
 
 <p align="center">
-  <a href="https://github.com/mudassir131-dev" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/GITHUB-27272A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+  <a href="https://www.instagram.com/mud4sssir7/" target="_blank" rel="noreferrer">
+    <img src="./assets/btn-instagram.svg" height="44" alt="Instagram" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/mudasir-ahmad7" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/LINKEDIN-27272A?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
+    <img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="[fill: link]" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/GMAIL-27272A?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Gmail" />
-  </a>
-  &nbsp;
-  <a href="https://portfolioooooss.vercel.app" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/PORTFOLIO-27272A?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portfolio" />
-  </a>
-  &nbsp;
-  <a href="[fill: link]" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/ELKHALIDA%20STUDIOS-27272A?style=for-the-badge&logo=sparkpost&logoColor=FFFFFF" alt="Elkhalida Studios" />
+  <a href="https://mudassir-mu.vercel.app" target="_blank" rel="noreferrer">
+    <img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio" />
   </a>
 </p>
 

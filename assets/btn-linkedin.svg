@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" width="180" height="48" role="img" aria-label="LinkedIn">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#18181D"/>
+      <stop offset="100%" stop-color="#09090D"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4D4D8"/>
+      <stop offset="50%" stop-color="#52525B"/>
+      <stop offset="100%" stop-color="#D4D4D8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rectangular gothic plate -->
+  <rect x="1.5" y="1.5" width="177" height="45" rx="3" ry="3" fill="url(#bg)" stroke="url(#borderGrad)" stroke-width="1.6"/>
+  <!-- Inner thin gothic hairline border -->
+  <rect x="5" y="5" width="170" height="38" rx="1.5" ry="1.5" fill="none" stroke="#3F3F46" stroke-width="0.9"/>
+
+  <!-- Subtle gothic corner diamonds -->
+  <polygon points="10,24 14,20 18,24 14,28" fill="#A1A1AA"/>
+  <polygon points="162,24 166,20 170,24 166,28" fill="#A1A1AA"/>
+
+  <!-- Centered Gothic Blackletter text only -->
+  <text x="90" y="30" text-anchor="middle" font-family="'Segoe UI Symbol','Cambria Math','DejaVu Serif',serif" font-size="21" fill="#F4F4F5" letter-spacing="1">𝕷𝖎𝖓𝖐𝖊𝖉𝕴𝖓</text>
+</svg>
