@@ -64,5 +64,5 @@
 <h3 align="center">𝕸𝖞 𝕿𝖊𝖈𝖍 𝕾𝖙𝖆𝖈𝖐</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,firebase,fastapi,laravel,mysql,kotlin,flutter,git,github,vercel,figma&perline=9&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, Firebase, FastAPI, Laravel, MySQL, Kotlin, Flutter, Git, GitHub, Vercel, Figma" />
+  <img src="./assets/tech-stack-gothic.svg" width="520" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, Firebase, FastAPI, Laravel, MySQL, Kotlin, Flutter, Git, GitHub, Vercel, Figma" />
 </p>
