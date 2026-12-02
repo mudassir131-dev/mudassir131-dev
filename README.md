@@ -17,7 +17,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/who-am-i-dark-bg.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/who-am-i-section-light.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/who-am-i-light-bg.svg" />
     <img src="./assets/who-am-i-dark-bg.svg" width="100%" alt="Who Am I — Mudassir" />
   </picture>
 </p>
@@ -49,7 +49,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-suzuki-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/quote-suzuki-light.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/quote-suzuki-light-bg.svg" />
     <img src="./assets/quote-suzuki-dark.svg" width="100%" alt="In the beginner's mind, there are many possibilities; in the expert's mind, there are few. — Shunryu Suzuki" />
   </picture>
 </p>
