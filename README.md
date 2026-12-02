@@ -85,54 +85,15 @@ Beyond the web, I am actively expanding into **mobile development** with `Kotlin
 
 <table width="100%">
   <tr>
-    <td width="45%" valign="top" align="center">
+    <td width="45%" valign="middle" align="center">
       <p align="center">
         <img src="./assets/heading-tech-stack.svg" width="320" alt="My Tech Stack" />
       </p>
       <p align="center">
         <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,firebase,fastapi,laravel,mysql,kotlin,flutter,git,github,vercel,figma&perline=6&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, Firebase, FastAPI, Laravel, MySQL, Kotlin, Flutter, Git, GitHub, Vercel, Figma" />
       </p>
-      <br/>
-      <p align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=mudassir131-dev&show_icons=true&bg_color=0D1117&border_color=E60012&title_color=E60012&icon_color=E60012&text_color=FFFFFF&border_radius=6" width="100%" alt="Mudassir GitHub Stats" />
-      </p>
     </td>
-    <td width="55%" valign="top">
-      <table width="100%">
-        <tr>
-          <td>
-            <b><a href="https://github.com/mudassir131-dev/Valley-Luxe">Valley-Luxe</a></b><br/>
-            Ultra-premium Kashmiri handicrafts e-commerce platform with luxury UI and smooth motion.<br/>
-            <code>React</code> <code>Tailwind CSS</code> <code>JavaScript</code> &nbsp;|&nbsp;
-            <a href="https://github.com/mudassir131-dev/Valley-Luxe">GitHub</a> • Live: <code>[fill]</code>
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <b><a href="https://github.com/mudassir131-dev/nocturne">Nocturne</a></b><br/>
-            Open-source Android music streaming app featuring Material 3 Expressive UI, offline caching, and clean MVVM.<br/>
-            <code>Kotlin</code> <code>Jetpack Compose</code> <code>Material 3</code> &nbsp;|&nbsp;
-            <a href="https://github.com/mudassir131-dev/nocturne">GitHub</a> • Live: <code>[fill]</code>
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <b><a href="https://github.com/mudassir131-dev/nocturne-web">nocturne-web</a></b><br/>
-            Modern web companion for Nocturne engineered for fast music discovery and responsive playback.<br/>
-            <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> &nbsp;|&nbsp;
-            <a href="https://github.com/mudassir131-dev/nocturne-web">GitHub</a> • Live: <code>[fill]</code>
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <b><a href="https://github.com/mudassir131-dev/spoti-Import">spoti-Import</a></b><br/>
-            Lightweight playlist migration tool for importing and syncing Spotify collections effortlessly.<br/>
-            <code>JavaScript</code> <code>Node.js</code> <code>API</code> &nbsp;|&nbsp;
-            <a href="https://github.com/mudassir131-dev/spoti-Import">GitHub</a> • Live: <code>[fill]</code>
-          </td>
-        </tr>
-      </table>
-      <br/>
+    <td width="55%" valign="middle" align="center">
       <p align="center">
         <a href="https://github.com/mudassir131-dev">
           <img src="https://streak-stats.demolab.com/?user=mudassir131-dev&background=0D1117&border=E60012&ring=E60012&fire=E60012&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E60012&sideLabels=E60012&dates=9CA3AF&stroke=E60012&border_radius=6" width="100%" alt="Mudassir GitHub Streak" />
