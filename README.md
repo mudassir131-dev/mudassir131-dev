@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.jpg" width="100%" alt="Mudassir Banner" />
+  <img src="./assets/banner.svg" width="100%" alt="مــدثــر" />
 </p>
 
 <p align="center">
