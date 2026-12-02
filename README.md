@@ -136,3 +136,11 @@
     <img src="https://cdn.simpleicons.org/python/E5E7EB" width="38" height="38" alt="Python" />
   </picture>
 </p>
+
+<p align="right">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/spider-corner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/spider-corner-light.svg" />
+    <img src="./assets/spider-corner-dark.svg" width="210" alt="Animated Corner Spider and Web" />
+  </picture>
+</p>
