@@ -77,7 +77,7 @@ Beyond the web, I am actively expanding into **mobile development** with `Kotlin
 
 <p align="center">
   <a href="https://github.com/mudassir131-dev">
-    <img src="https://ghchart.rshah.org/E60012/mudassir131-dev" width="100%" alt="Mudassir GitHub Contribution Graph" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mudassir131-dev&bg_color=0D1117&color=FFFFFF&line=E60012&point=FFFFFF&area=true&area_color=E60012&title_color=FFFFFF&custom_title=My%20Contributions&hide_border=false&border_color=E60012" width="100%" alt="Mudassir GitHub Contribution Graph" />
   </a>
 </p>
 
