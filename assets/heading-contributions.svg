@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 92" width="460" height="92" role="img" aria-label="My Contributions">
+  <defs>
+    <filter id="stickerShadow" x="-10%" y="-10%" width="125%" height="135%">
+      <feDropShadow dx="5" dy="5" stdDeviation="0" flood-color="#E60012" flood-opacity="0.95"/>
+    </filter>
+  </defs>
+
+  <!-- Accent comic shards -->
+  <polygon points="18,66 48,42 54,74" fill="#FFFFFF"/>
+  <polygon points="404,34 446,56 394,76" fill="#FFFFFF"/>
+  <polygon points="370,12 396,24 374,34" fill="#E60012"/>
+
+  <!-- Small tilted top tag -->
+  <g transform="translate(56, 6) rotate(-5)">
+    <polygon points="0,3 92,0 88,20 -2,22" fill="#E60012" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="45" y="15" text-anchor="middle" font-family="'Arial Black',sans-serif" font-weight="900" font-size="10.5" letter-spacing="2" fill="#FFFFFF">ACTIVITY</text>
+  </g>
+
+  <!-- Main jagged sticker box -->
+  <g filter="url(#stickerShadow)">
+    <polygon points="44,32 406,22 394,78 58,84" fill="#0A0A0E" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Stylized bold heading -->
+  <text x="226" y="62" text-anchor="middle" font-family="'Impact','Arial Black',sans-serif" font-weight="900" font-size="31" letter-spacing="2.2" fill="#FFFFFF" transform="rotate(-1.3 226 56)">MY CONTRIBUTIONS</text>
+</svg>
