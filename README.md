@@ -20,9 +20,9 @@
 
 <br/>
 
-<img align="left" src="./assets/who-am-i.svg" width="320" alt="Mudassir Monochrome Emblem" />
+<img align="left" src="./assets/who-am-i.svg" width="260" alt="Ghost Glitch Scanning Graphic" />
 
-<br/><br/><br/>
+<br/><br/><br/><br/>
 
 <h3 align="center">Who Am I?</h3>
 
