@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 86" width="460" height="86" role="img" aria-label="My Contributions">
-  <!-- Sleek Persona-style white ink comic ribbon (NO brutalist drop shadow) -->
-  <polygon points="18,58 46,42 42,66" fill="#FFFFFF"/>
-  <polygon points="410,36 444,50 404,64" fill="#FFFFFF"/>
-  <path d="M58,28 L398,20 L388,68 L68,72 Z" fill="#09090D" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M66,22 L152,14 L148,30 L64,34 Z" fill="#E60012"/>
-  <text x="108" y="26" text-anchor="middle" font-family="'Segoe UI','Arial',sans-serif" font-weight="800" font-size="9.5" letter-spacing="2.2" fill="#FFFFFF">ACTIVITY</text>
-  <text x="230" y="55" text-anchor="middle" font-family="'Impact','Arial Black',sans-serif" font-weight="900" font-size="28" letter-spacing="2.5" fill="#FFFFFF" transform="rotate(-1.1 230 50)">MY CONTRIBUTIONS</text>
-</svg>

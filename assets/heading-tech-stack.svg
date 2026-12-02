@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 86" width="420" height="86" role="img" aria-label="My Tech Stack">
-  <!-- Sleek Persona-style white ink comic ribbon (NO brutalist drop shadow) -->
-  <polygon points="18,58 46,42 42,66" fill="#FFFFFF"/>
-  <polygon points="370,36 404,50 364,64" fill="#FFFFFF"/>
-  <path d="M54,28 L360,20 L350,68 L64,72 Z" fill="#09090D" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M62,22 L144,14 L140,30 L60,34 Z" fill="#E60012"/>
-  <text x="102" y="26" text-anchor="middle" font-family="'Segoe UI','Arial',sans-serif" font-weight="800" font-size="9.5" letter-spacing="2.2" fill="#FFFFFF">ARSENAL</text>
-  <text x="208" y="55" text-anchor="middle" font-family="'Impact','Arial Black',sans-serif" font-weight="900" font-size="28" letter-spacing="2.5" fill="#FFFFFF" transform="rotate(-1.1 208 50)">MY TECH STACK</text>
-</svg>
