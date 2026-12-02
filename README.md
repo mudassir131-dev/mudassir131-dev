@@ -10,45 +10,53 @@
 
 <br/>
 
-<p align="center">
-  <img src="./assets/ghost-glitch.svg" width="260" alt="Ghost Glitch Scanning Graphic" />
-</p>
+<img align="left" src="./assets/ghost-glitch.svg" width="260" alt="Ghost Glitch Scanning Graphic" />
 
-<h3 align="center">𝖂𝖍𝖔 𝕬𝖒 𝕴?</h3>
+<br/><br/><br/><br/>
 
-<p align="center">
-  21-𝖞𝖊𝖆𝖗-𝖔𝖑𝖉 𝖋𝖚𝖑𝖑-𝖘𝖙𝖆𝖈𝖐 𝖉𝖊𝖛𝖊𝖑𝖔𝖕𝖊𝖗 𝖜𝖎𝖙𝖍 1+ 𝖞𝖊𝖆𝖗𝖘 𝖔𝖋 𝖊𝖝𝖕𝖊𝖗𝖎𝖊𝖓𝖈𝖊 𝖎𝖓 𝖜𝖊𝖇 𝖉𝖊𝖛𝖊𝖑𝖔𝖕𝖒𝖊𝖓𝖙 𝖆𝖓𝖉 𝖜𝖊𝖇 𝖉𝖊𝖘𝖎𝖌𝖓. 𝕴 𝖆𝖒 𝖈𝖚𝖗𝖗𝖊𝖓𝖙𝖑𝖞 𝖘𝖙𝖚𝖉𝖞𝖎𝖓𝖌 𝕴𝖓𝖋𝖔𝖗𝖒𝖆𝖙𝖎𝖔𝖓 𝕿𝖊𝖈𝖍𝖓𝖔𝖑𝖔𝖌𝖞 𝖆𝖙 𝕶𝖆𝖘𝖍𝖒𝖎𝖗 𝕲𝖔𝖛𝖊𝖗𝖓𝖒𝖊𝖓𝖙 𝕻𝖔𝖑𝖞𝖙𝖊𝖈𝖍𝖓𝖎𝖈 𝕮𝖔𝖑𝖑𝖊𝖌𝖊, 𝕾𝖗𝖎𝖓𝖆𝖌𝖆𝖗, 𝖆𝖓𝖉 𝕴 𝖆𝖑𝖘𝖔 𝖈𝖔𝖓𝖙𝖗𝖎𝖇𝖚𝖙𝖊 𝖙𝖔 𝖔𝖕𝖊𝖓-𝖘𝖔𝖚𝖗𝖈𝖊 𝖕𝖗𝖔𝖏𝖊𝖈𝖙𝖘 𝖔𝖓 𝕲𝖎𝖙𝕳𝖚𝖇. 𝕴 𝖊𝖓𝖏𝖔𝖞 𝖇𝖚𝖎𝖑𝖉𝖎𝖓𝖌 𝖈𝖑𝖊𝖆𝖓, 𝖗𝖊𝖘𝖕𝖔𝖓𝖘𝖎𝖛𝖊, 𝖆𝖓𝖉 𝖚𝖘𝖊𝖗-𝖋𝖗𝖎𝖊𝖓𝖉𝖑𝖞 𝖜𝖊𝖇𝖘𝖎𝖙𝖊𝖘 𝖙𝖍𝖆𝖙 𝖈𝖔𝖒𝖇𝖎𝖓𝖊 𝖘𝖙𝖗𝖔𝖓𝖌 𝖉𝖊𝖘𝖎𝖌𝖓 𝖜𝖎𝖙𝖍 𝖗𝖊𝖑𝖎𝖆𝖇𝖑𝖊 𝖋𝖚𝖓𝖈𝖙𝖎𝖔𝖓𝖆𝖑𝖎𝖙𝖞.
-</p>
+<h3 align="center">Who Am I?</h3>
+
+21-year-old full-stack developer with 1+ years of experience in web development and web design. I am currently studying Information Technology at Kashmir Government Polytechnic College, Srinagar, and I also contribute to open-source projects on GitHub. I enjoy building clean, responsive, and user-friendly websites that combine strong design with reliable functionality.
+
+<br clear="left"/>
 
 <br/>
 
-<h4 align="center">𝖄𝖔𝖚 𝖈𝖆𝖓 𝖈𝖑𝖎𝖈𝖐 𝖍𝖊𝖗𝖊</h4>
+<h4 align="center">You can click here</h4>
 
 <p align="center">
-  <a href="https://www.instagram.com/mud4sssir7/" target="_blank" rel="noreferrer">
-    <img src="./assets/btn-instagram.svg" height="44" alt="Instagram" />
+  <a href="https://github.com/mudassir131-dev" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/GITHUB-27272A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/mudasir-ahmad7" target="_blank" rel="noreferrer">
-    <img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-27272A?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="https://mudassir-mu.vercel.app" target="_blank" rel="noreferrer">
-    <img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio" />
+  <a href="[fill: link]" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/GMAIL-27272A?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Gmail" />
+  </a>
+  &nbsp;
+  <a href="https://portfolioooooss.vercel.app" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/PORTFOLIO-27272A?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portfolio" />
+  </a>
+  &nbsp;
+  <a href="[fill: link]" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/ELKHALIDA%20STUDIOS-27272A?style=for-the-badge&logo=sparkpost&logoColor=FFFFFF" alt="Elkhalida Studios" />
   </a>
 </p>
 
 <br/>
 
-<img align="right" src="./assets/gothic-rifle.svg" width="210" alt="Ornate Gothic Rifle" />
+<p align="center">
+  <img src="./assets/gothic-rifle-matrix.svg" width="520" alt="Ornate Gothic Rifle Matrix Scan" />
+</p>
 
 > **Caution**
 >
 > Code is never finished, it only gets better.
 >
 > What you see here is built with **practice, curiosity, and persistence.**
-
-<br clear="right"/>
 
 <br/>
 
