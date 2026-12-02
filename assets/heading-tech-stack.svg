@@ -1,26 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 92" width="420" height="92" role="img" aria-label="My Tech Stack">
-  <defs>
-    <filter id="stackShadow" x="-10%" y="-10%" width="125%" height="135%">
-      <feDropShadow dx="5" dy="5" stdDeviation="0" flood-color="#E60012" flood-opacity="0.95"/>
-    </filter>
-  </defs>
-
-  <!-- Accent comic shards -->
-  <polygon points="16,64 46,42 50,74" fill="#FFFFFF"/>
-  <polygon points="366,34 406,54 358,76" fill="#FFFFFF"/>
-  <polygon points="334,12 360,24 338,34" fill="#E60012"/>
-
-  <!-- Small tilted top tag -->
-  <g transform="translate(52, 6) rotate(-5)">
-    <polygon points="0,3 88,0 84,20 -2,22" fill="#E60012" stroke="#FFFFFF" stroke-width="2"/>
-    <text x="43" y="15" text-anchor="middle" font-family="'Arial Black',sans-serif" font-weight="900" font-size="10.5" letter-spacing="2" fill="#FFFFFF">ARSENAL</text>
-  </g>
-
-  <!-- Main jagged sticker box -->
-  <g filter="url(#stackShadow)">
-    <polygon points="42,32 370,22 358,78 54,84" fill="#0A0A0E" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round"/>
-  </g>
-
-  <!-- Stylized bold heading -->
-  <text x="208" y="62" text-anchor="middle" font-family="'Impact','Arial Black',sans-serif" font-weight="900" font-size="31" letter-spacing="2.5" fill="#FFFFFF" transform="rotate(-1.4 208 56)">MY TECH STACK</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 86" width="420" height="86" role="img" aria-label="My Tech Stack">
+  <!-- Sleek Persona-style white ink comic ribbon (NO brutalist drop shadow) -->
+  <polygon points="18,58 46,42 42,66" fill="#FFFFFF"/>
+  <polygon points="370,36 404,50 364,64" fill="#FFFFFF"/>
+  <path d="M54,28 L360,20 L350,68 L64,72 Z" fill="#09090D" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M62,22 L144,14 L140,30 L60,34 Z" fill="#E60012"/>
+  <text x="102" y="26" text-anchor="middle" font-family="'Segoe UI','Arial',sans-serif" font-weight="800" font-size="9.5" letter-spacing="2.2" fill="#FFFFFF">ARSENAL</text>
+  <text x="208" y="55" text-anchor="middle" font-family="'Impact','Arial Black',sans-serif" font-weight="900" font-size="28" letter-spacing="2.5" fill="#FFFFFF" transform="rotate(-1.1 208 50)">MY TECH STACK</text>
 </svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" role="img" aria-label="Ornate Gothic Knife Illustration">
+  <defs>
+    <linearGradient id="gothicSteel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="42%" stop-color="#D6DAE4"/>
+      <stop offset="72%" stop-color="#4B5563"/>
+      <stop offset="100%" stop-color="#09090D"/>
+    </linearGradient>
+    <linearGradient id="steelEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#9CA3AF"/>
+    </linearGradient>
+    <linearGradient id="crimsonWrap" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF1E38"/>
+      <stop offset="100%" stop-color="#8B0015"/>
+    </linearGradient>
+    <filter id="knifeShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#000000" flood-opacity="0.7"/>
+    </filter>
+  </defs>
+
+  <!-- Sweeping gothic manga ink slash arc behind knife -->
+  <path d="M18,136 C56,96 112,56 178,22 C134,62 84,102 36,144 Z" fill="#E60012" opacity="0.78"/>
+  <path d="M32,146 C76,110 126,76 184,42" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Ornate Gothic Knife angled diagonally -->
+  <g transform="translate(102, 82) rotate(-38)" filter="url(#knifeShadow)">
+    <!-- Curved Gothic Double-Edged Blade -->
+    <path d="M-86,2 C-62,-12 -24,-16 14,-11 L20,0 L14,11 C-20,16 -56,12 -86,2 Z" fill="url(#gothicSteel)" stroke="#09090D" stroke-width="2.6" stroke-linejoin="round"/>
+    <!-- Bright upper bevel edge -->
+    <path d="M-82,2 C-58,-9 -24,-13 12,-9 L16,-2 C-22,-5 -56,-3 -82,2 Z" fill="url(#steelEdge)" opacity="0.9"/>
+    <!-- Gothic fuller groove & crimson bloodline accent -->
+    <path d="M-58,1 C-32,-2 -8,-2 12,-1" fill="none" stroke="#09090D" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M-50,1 C-28,-1 -8,-1 10,-1" fill="none" stroke="#E60012" stroke-width="1.2" stroke-linecap="round"/>
+    <!-- Decorative gothic ricasso cutouts -->
+    <circle cx="4" cy="0" r="2.2" fill="#09090D"/>
+    <circle cx="-5" cy="0" r="1.5" fill="#E60012"/>
+
+    <!-- Ornate Gothic Winged / Baroque Filigree Crossguard -->
+    <path d="M14,-12 C18,-28 8,-36 -2,-34 C12,-30 22,-22 25,-8 L28,0 L25,8 C22,22 12,30 -2,34 C8,36 18,28 14,12 L20,0 Z" fill="#111118" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"/>
+    <!-- Crimson gemstone in crossguard center -->
+    <polygon points="16,0 22,-5 28,0 22,5" fill="#FF1E38" stroke="#FFFFFF" stroke-width="1"/>
+    <!-- Filigree curls -->
+    <path d="M19,-18 C25,-22 28,-14 23,-10" fill="none" stroke="#E60012" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M19,18 C25,22 28,14 23,10" fill="none" stroke="#E60012" stroke-width="1.6" stroke-linecap="round"/>
+
+    <!-- Contoured Gothic Grip with Crimson Binding -->
+    <path d="M27,-6 C38,-8 52,-8 64,-5 L64,5 C52,8 38,8 27,6 Z" fill="#09090D" stroke="#FFFFFF" stroke-width="1.6"/>
+    <!-- Diagonal crimson leather wrap bands -->
+    <path d="M32,-6 L37,6 M40,-7 L45,7 M48,-7 L53,7 M56,-6 L61,6" stroke="url(#crimsonWrap)" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Ornate Gothic Fleur-de-Lis / Spiked Pommel -->
+    <path d="M63,-7 C70,-12 76,-6 84,0 C76,6 70,12 63,7 L66,0 Z" fill="#111118" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"/>
+    <circle cx="71" cy="0" r="2.6" fill="#E60012"/>
+  </g>
+
+  <!-- Crisp anime sparkle at blade tip -->
+  <path d="M26,126 Q32,120 34,112 Q36,120 42,126 Q36,128 34,136 Q32,128 26,126 Z" fill="#FFFFFF"/>
+</svg>

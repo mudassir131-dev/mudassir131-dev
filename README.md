@@ -60,7 +60,7 @@ Beyond the web, I am actively expanding into **mobile development** with `Kotlin
 
 <br/>
 
-<img align="right" src="./assets/dagger.svg" width="130" alt="Red and Black Dagger Graphic" />
+<img align="right" src="./assets/gothic-knife.svg" width="155" alt="Ornate Gothic Knife Graphic" />
 
 > [!CAUTION]
 > Code is never finished, it only gets better.

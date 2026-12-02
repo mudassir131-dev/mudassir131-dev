@@ -1,183 +1,131 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="MUDASSIR - FULL-STACK DEVELOPER Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="MUDASSIR — FULL-STACK DEVELOPER Anime Banner">
   <defs>
-    <linearGradient id="redBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FF0A24"/>
+    <linearGradient id="crimsonSweep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF0F29"/>
       <stop offset="55%" stop-color="#D90429"/>
-      <stop offset="100%" stop-color="#9B0018"/>
+      <stop offset="100%" stop-color="#8B0016"/>
     </linearGradient>
-    <linearGradient id="darkBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0A0A0E"/>
-      <stop offset="100%" stop-color="#14141D"/>
+    <linearGradient id="nightFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#09090D"/>
+      <stop offset="65%" stop-color="#0D0E14"/>
+      <stop offset="100%" stop-color="#060609"/>
     </linearGradient>
-    <pattern id="halftone" width="10" height="10" patternUnits="userSpaceOnUse">
-      <circle cx="3" cy="3" r="1.4" fill="#000000" fill-opacity="0.22"/>
+    <radialGradient id="animeGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FF1E38" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#D90429" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#09090D" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="mangaDots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="1.1" fill="#000000" fill-opacity="0.16"/>
     </pattern>
-    <pattern id="redDots" width="12" height="12" patternUnits="userSpaceOnUse">
-      <circle cx="4" cy="4" r="1.3" fill="#E60012" fill-opacity="0.28"/>
-    </pattern>
-    <filter id="hardShadow" x="-10%" y="-10%" width="130%" height="130%">
-      <feDropShadow dx="4" dy="5" stdDeviation="0" flood-color="#050508" flood-opacity="0.95"/>
-    </filter>
-    <clipPath id="bannerClip">
-      <rect x="0" y="0" width="1200" height="260" rx="10" ry="10"/>
+    <clipPath id="clip">
+      <rect x="0" y="0" width="1200" height="280" rx="12" ry="12"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#bannerClip)">
-    <!-- Base crimson field -->
-    <rect x="0" y="0" width="1200" height="260" fill="url(#redBg)"/>
-    <rect x="0" y="0" width="760" height="260" fill="url(#halftone)"/>
+  <g clip-path="url(#clip)">
+    <!-- Crimson left backdrop -->
+    <rect x="0" y="0" width="1200" height="280" fill="url(#crimsonSweep)"/>
+    <rect x="0" y="0" width="760" height="280" fill="url(#mangaDots)"/>
 
-    <!-- Dynamic comic speed stripes on crimson side -->
-    <polygon points="-20,210 540,145 520,175 -20,248" fill="#8C0015" opacity="0.5"/>
-    <polygon points="80,-10 190,-10 70,260 -40,260" fill="#FF2A42" opacity="0.2"/>
-    <polygon points="390,-10 440,-10 340,260 290,260" fill="#0A0A0E" opacity="0.16"/>
+    <!-- Sweeping anime action curves in background -->
+    <path d="M-40,240 Q240,170 590,210 L590,280 L-40,280 Z" fill="#9E001A" opacity="0.55"/>
+    <path d="M-20,55 Q290,15 620,75 L620,40 Q290,-10 -20,25 Z" fill="#FFFFFF" opacity="0.12"/>
 
-    <!-- Sharp jagged Persona diagonal split into dark navy/black panel -->
-    <polygon points="645,-10 1210,-10 1210,270 555,270 605,155 572,138" fill="url(#darkBg)"/>
-    <polygon points="645,-10 662,-10 589,138 622,155 572,270 555,270 605,155 572,138" fill="#FFFFFF"/>
-    <polygon points="628,-10 645,-10 572,138 605,155 555,270 538,270 588,155 555,138" fill="#0A0A0E"/>
+    <!-- Fluid curved manga slash into deep black anime night panel -->
+    <path d="M610,-10 C560,85 630,155 540,290 L1210,290 L1210,-10 Z" fill="url(#nightFade)"/>
+    <path d="M610,-10 C560,85 630,155 540,290 L554,290 C644,155 574,85 624,-10 Z" fill="#FFFFFF"/>
+    <path d="M598,-10 C548,85 618,155 528,290 L536,290 C626,155 556,85 606,-10 Z" fill="#09090D"/>
 
-    <!-- Red halftone accents on right dark field -->
-    <rect x="640" y="0" width="560" height="260" fill="url(#redDots)"/>
+    <!-- Crimson atmospheric glow behind anime figure -->
+    <ellipse cx="810" cy="145" rx="220" ry="165" fill="url(#animeGlow)"/>
 
-    <!-- Floating jagged red shards in dark side -->
-    <polygon points="940,18 1020,42 970,64" fill="#E60012" opacity="0.85"/>
-    <polygon points="640,215 715,198 690,245" fill="#E60012" opacity="0.7"/>
-    <polygon points="1085,195 1175,165 1150,225" fill="#E60012" opacity="0.35"/>
+    <!-- Flowing manga ink speed strokes & drifting red petals -->
+    <path d="M620,65 Q700,45 770,58" fill="none" stroke="#E60012" stroke-width="2" opacity="0.7"/>
+    <path d="M895,38 Q975,28 1050,52" fill="none" stroke="#FFFFFF" stroke-width="1.4" opacity="0.45"/>
+    <path d="M915,210 Q1010,185 1110,215" fill="none" stroke="#E60012" stroke-width="1.8" opacity="0.6"/>
+    <!-- Drifting crimson anime embers/petals -->
+    <path d="M652,188 C662,178 674,182 668,194 C660,200 648,196 652,188 Z" fill="#FF1E38" opacity="0.85"/>
+    <path d="M936,96 C944,88 955,92 949,102 C942,107 932,103 936,96 Z" fill="#FF1E38" opacity="0.8"/>
+    <path d="M680,46 C686,40 694,43 690,50 C685,54 677,51 680,46 Z" fill="#FFFFFF" opacity="0.75"/>
 
-    <!-- Left-side stylized Persona ransom/comic title: MUDASSIR -->
-    <g filter="url(#hardShadow)">
-      <!-- M -->
-      <g transform="translate(62, 68) rotate(-6)">
-        <polygon points="0,4 54,0 50,62 4,66" fill="#0A0A0E" stroke="#FFFFFF" stroke-width="3"/>
-        <text x="27" y="48" text-anchor="middle" font-family="'Impact','Arial Black',sans-serif" font-weight="900" font-size="44" fill="#FFFFFF">M</text>
-      </g>
-      <!-- U -->
-      <g transform="translate(120, 62) rotate(4)">
-        <polygon points="2,0 50,4 48,64 0,60" fill="#FFFFFF" stroke="#0A0A0E" stroke-width="3.5"/>
-        <text x="25" y="47" text-anchor="middle" font-family="'Impact','Arial Black',sans-serif" font-weight="900" font-size="44" fill="#0A0A0E">U</text>
-      </g>
-      <!-- D -->
-      <g transform="translate(174, 70) rotate(-3)">
-        <polygon points="0,2 50,0 52,62 2,64" fill="#0A0A0E" stroke="#FFFFFF" stroke-width="3"/>
-        <text x="26" y="47" text-anchor="middle" font-family="'Impact','Arial Black',sans-serif" font-weight="900" font-size="44" fill="#FFFFFF">D</text>
-      </g>
-      <!-- A -->
-      <g transform="translate(230, 60) rotate(5)">
-        <polygon points="4,0 52,4 48,64 0,60" fill="#FFFFFF" stroke="#0A0A0E" stroke-width="3.5"/>
-        <text x="26" y="47" text-anchor="middle" font-family="'Impact','Arial Black',sans-serif" font-weight="900" font-size="44" fill="#D90429">A</text>
-      </g>
-      <!-- S -->
-      <g transform="translate(284, 70) rotate(-5)">
-        <polygon points="0,4 48,0 50,62 2,64" fill="#0A0A0E" stroke="#FFFFFF" stroke-width="3"/>
-        <text x="25" y="47" text-anchor="middle" font-family="'Impact','Arial Black',sans-serif" font-weight="900" font-size="44" fill="#FFFFFF">S</text>
-      </g>
-      <!-- S -->
-      <g transform="translate(336, 62) rotate(4)">
-        <polygon points="2,0 50,4 48,62 0,60" fill="#FFFFFF" stroke="#0A0A0E" stroke-width="3.5"/>
-        <text x="25" y="47" text-anchor="middle" font-family="'Impact','Arial Black',sans-serif" font-weight="900" font-size="44" fill="#0A0A0E">S</text>
-      </g>
-      <!-- I -->
-      <g transform="translate(390, 68) rotate(-4)">
-        <polygon points="0,2 34,0 36,62 2,64" fill="#0A0A0E" stroke="#FFFFFF" stroke-width="3"/>
-        <text x="18" y="47" text-anchor="middle" font-family="'Impact','Arial Black',sans-serif" font-weight="900" font-size="44" fill="#FFFFFF">I</text>
-      </g>
-      <!-- R -->
-      <g transform="translate(428, 60) rotate(6)">
-        <polygon points="2,0 52,4 48,64 0,60" fill="#FFFFFF" stroke="#0A0A0E" stroke-width="3.5"/>
-        <text x="26" y="47" text-anchor="middle" font-family="'Impact','Arial Black',sans-serif" font-weight="900" font-size="44" fill="#0A0A0E">R</text>
-      </g>
+    <!-- Clean High-Contrast Anime Typography (NO brutalist boxes) -->
+    <g transform="translate(76, 132) rotate(-2.5)">
+      <!-- Ink outline shadow layer -->
+      <text x="5" y="6" font-family="'Impact','Arial Black',sans-serif" font-weight="900" font-size="82" letter-spacing="4" fill="#09090D">MUDASSIR</text>
+      <!-- Crisp white main display lettering -->
+      <text x="0" y="0" font-family="'Impact','Arial Black',sans-serif" font-weight="900" font-size="82" letter-spacing="4" fill="#FFFFFF" stroke="#09090D" stroke-width="3.5" paint-order="stroke">MUDASSIR</text>
+      <!-- Sleek crimson slash underline -->
+      <path d="M4,18 Q210,8 422,16 L414,24 Q208,16 -2,25 Z" fill="#09090D"/>
+      <!-- Clean subtitle -->
+      <text x="8" y="54" font-family="'Segoe UI','Trebuchet MS',sans-serif" font-weight="800" font-size="22" letter-spacing="8.5" fill="#09090D">FULL-STACK DEVELOPER</text>
+      <text x="6" y="52" font-family="'Segoe UI','Trebuchet MS',sans-serif" font-weight="800" font-size="22" letter-spacing="8.5" fill="#FFFFFF">FULL-STACK DEVELOPER</text>
     </g>
 
-    <!-- Subtitle ribbon: FULL-STACK DEVELOPER -->
-    <g transform="translate(108, 152) rotate(-2.2)">
-      <polygon points="0,6 370,0 358,38 -10,44" fill="#0A0A0E" stroke="#FFFFFF" stroke-width="2.2"/>
-      <polygon points="-14,12 4,8 0,40 -18,42" fill="#FFFFFF"/>
-      <text x="180" y="29" text-anchor="middle" font-family="'Segoe UI','Arial Black',sans-serif" font-weight="900" font-size="20" letter-spacing="4.5" fill="#FFFFFF">FULL-STACK DEVELOPER</text>
-    </g>
-
-    <!-- Small status tag -->
-    <g transform="translate(115, 206) rotate(-1.5)">
-      <rect x="0" y="0" width="165" height="22" fill="#0A0A0E" opacity="0.85"/>
-      <text x="82" y="15" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-weight="700" font-size="11" letter-spacing="1.5" fill="#FFCBD1">@MUDASSIR131-DEV</text>
-    </g>
-
-    <!-- Original Anime-Style Developer Silhouette Artwork (Center-Right) -->
+    <!-- Fluid Japanese Anime Character Illustration (Center-Right) -->
     <g transform="translate(650, 8)">
-      <!-- Crimson energy aura behind character -->
-      <polygon points="115,15 245,5 215,248 65,248" fill="#E60012" opacity="0.92"/>
-      <polygon points="130,28 232,20 205,248 82,248" fill="#FFFFFF" opacity="0.12"/>
+      <!-- Dynamic crimson moon/halo behind character -->
+      <circle cx="164" cy="118" r="96" fill="#E60012" opacity="0.88"/>
+      <circle cx="176" cy="112" r="88" fill="#09090D" opacity="0.32"/>
 
-      <!-- Manga speed lines around character -->
-      <line x1="40" y1="70" x2="95" y2="95" stroke="#FFFFFF" stroke-width="2" opacity="0.7"/>
-      <line x1="255" y1="45" x2="295" y2="25" stroke="#E60012" stroke-width="2.5"/>
-      <line x1="262" y1="115" x2="310" y2="108" stroke="#FFFFFF" stroke-width="1.8" opacity="0.6"/>
+      <!-- Flowing dark anime trench coat & high collar -->
+      <path d="M42,275 C58,210 86,164 128,150 L198,150 C244,166 274,212 290,275 Z" fill="#0A0A0F" stroke="#FFFFFF" stroke-width="2.5"/>
+      <!-- Sweeping coat folds & lapels -->
+      <path d="M124,148 C134,195 148,225 144,275 L102,275 C106,228 112,186 124,148 Z" fill="#FFFFFF"/>
+      <path d="M202,148 C192,195 178,225 182,275 L224,275 C220,228 214,186 202,148 Z" fill="#FFFFFF"/>
+      <!-- Crimson scarf / inner tie flowing -->
+      <path d="M150,174 C160,180 168,180 176,174 L170,275 L156,275 Z" fill="#E60012"/>
+      <path d="M114,152 C92,166 72,184 54,210 C82,196 106,184 128,176 Z" fill="#E60012" opacity="0.9"/>
+      <!-- High popped anime collar -->
+      <path d="M124,152 C118,128 122,110 136,104 C138,126 144,144 154,162 Z" fill="#12121B" stroke="#FFFFFF" stroke-width="2"/>
+      <path d="M202,152 C208,128 204,110 190,104 C188,126 182,144 172,162 Z" fill="#12121B" stroke="#FFFFFF" stroke-width="2"/>
 
-      <!-- Shoulders / High-collar tech jacket -->
-      <path d="M58,252 L82,168 L116,144 L196,144 L234,174 L252,252 Z" fill="#0A0A0E" stroke="#FFFFFF" stroke-width="3"/>
-      <!-- White manga jacket lapels & collar -->
-      <polygon points="116,144 148,188 128,252 96,252 104,176" fill="#FFFFFF"/>
-      <polygon points="196,144 166,188 188,252 214,252 208,176" fill="#FFFFFF"/>
-      <!-- Red inner shirt / tie slash -->
-      <polygon points="148,186 166,186 161,252 153,252" fill="#E60012"/>
-      <!-- Jacket collar high points -->
-      <polygon points="112,144 128,118 144,158" fill="#161622" stroke="#FFFFFF" stroke-width="2.5"/>
-      <polygon points="200,144 184,118 168,158" fill="#161622" stroke="#FFFFFF" stroke-width="2.5"/>
+      <!-- Neck with anime shadow -->
+      <path d="M148,128 L178,128 L174,172 L152,172 Z" fill="#F4F4F8"/>
+      <path d="M149,128 L177,128 C173,144 162,150 150,142 Z" fill="#0A0A0F" opacity="0.8"/>
 
-      <!-- Neck -->
-      <polygon points="142,126 172,126 168,162 146,162" fill="#F2F2F5"/>
-      <polygon points="145,126 171,126 166,144 148,136" fill="#0A0A0E" opacity="0.85"/>
+      <!-- Refined Anime Face & Jawline -->
+      <path d="M132,74 C132,102 138,122 163,140 C188,122 194,102 194,74 C194,48 132,48 132,74 Z" fill="#FFFFFF" stroke="#0A0A0F" stroke-width="2.5"/>
+      <!-- Subtle manga cheek shadow -->
+      <path d="M133,84 C136,108 146,124 163,139 C150,122 145,104 146,88 Z" fill="#D4D6E2"/>
 
-      <!-- Anime Head & Jawline -->
-      <path d="M126,72 L188,72 L184,116 L157,138 L130,116 Z" fill="#FFFFFF" stroke="#0A0A0E" stroke-width="3"/>
-      <!-- Sharp manga cheek shadow -->
-      <polygon points="126,86 146,104 157,138 130,116" fill="#D5D7E0"/>
+      <!-- Flowing Organic Spiky Anime Hair (Layered Bezier Strands) -->
+      <path d="M126,104 C112,86 112,58 128,44 C124,34 134,20 152,24 C162,12 184,14 192,28 C210,24 220,40 212,56 C224,68 218,92 200,104 C202,86 196,74 188,68 C184,82 174,90 168,94 C172,80 170,70 164,64 C156,78 148,88 138,94 C142,80 140,70 134,68 C128,78 126,90 126,104 Z" fill="#09090D" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round"/>
+      <!-- Dynamic hair bangs framing face -->
+      <path d="M144,58 C142,74 146,88 154,96 C152,82 154,70 160,60 Z" fill="#09090D"/>
+      <path d="M174,56 C178,72 178,86 172,96 C182,86 188,74 188,60 Z" fill="#09090D"/>
+      <!-- Glossy white anime hair highlight -->
+      <path d="M142,46 Q162,38 182,46 Q164,44 142,46 Z" fill="#FFFFFF" opacity="0.9"/>
+      <path d="M186,50 Q198,54 204,64 Q194,58 186,50 Z" fill="#E60012" opacity="0.9"/>
 
-      <!-- Spiky Anime Hair (Layered black with crisp white highlights) -->
-      <path d="M114,96 L104,64 L124,62 L118,34 L146,46 L160,22 L176,44 L204,32 L196,60 L216,66 L200,98 L192,76 L176,88 L162,72 L144,90 L132,76 Z" fill="#0A0A0E" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round"/>
-      <!-- Hair shine slash -->
-      <polygon points="134,54 158,48 152,56 130,60" fill="#FFFFFF"/>
-      <polygon points="168,48 188,54 182,60 164,55" fill="#E60012"/>
+      <!-- Sharp Anime Eyes with Crimson Iris Glow -->
+      <!-- Left eye -->
+      <path d="M139,93 Q148,89 156,94 Q148,99 139,95 Z" fill="#09090D"/>
+      <ellipse cx="148" cy="94" rx="3.2" ry="2.6" fill="#FF0F29"/>
+      <circle cx="149.2" cy="93.2" r="1.1" fill="#FFFFFF"/>
+      <!-- Right eye -->
+      <path d="M170,94 Q178,89 187,93 Q178,99 170,95 Z" fill="#09090D"/>
+      <ellipse cx="178" cy="94" rx="3.2" ry="2.6" fill="#FF0F29"/>
+      <circle cx="179.2" cy="93.2" r="1.1" fill="#FFFFFF"/>
+      <!-- Eyebrows -->
+      <path d="M138,86 Q148,83 157,87" fill="none" stroke="#09090D" stroke-width="2" stroke-linecap="round"/>
+      <path d="M169,87 Q178,83 188,86" fill="none" stroke="#09090D" stroke-width="2" stroke-linecap="round"/>
 
-      <!-- Stylized Sharp Glasses with Anime Glare -->
-      <polygon points="131,91 153,93 151,106 133,105" fill="#0A0A0E" stroke="#E60012" stroke-width="2"/>
-      <polygon points="161,93 183,91 181,105 163,106" fill="#0A0A0E" stroke="#E60012" stroke-width="2"/>
-      <line x1="153" y1="96" x2="161" y2="96" stroke="#E60012" stroke-width="2.2"/>
-      <!-- White diagonal lens glare -->
-      <polygon points="135,93 142,93 137,104 133,104" fill="#FFFFFF"/>
-      <polygon points="165,93 172,93 167,104 163,104" fill="#FFFFFF"/>
-
-      <!-- Confident smirk -->
-      <path d="M148,118 Q158,122 167,116" fill="none" stroke="#0A0A0E" stroke-width="2.5" stroke-linecap="round"/>
-
-      <!-- Headphones around neck/ears -->
-      <rect x="113" y="84" width="11" height="26" rx="4" fill="#E60012" stroke="#FFFFFF" stroke-width="2"/>
-      <rect x="190" y="84" width="11" height="26" rx="4" fill="#E60012" stroke="#FFFFFF" stroke-width="2"/>
-
-      <!-- Floating code emblem </> -->
-      <g transform="translate(230, 148) rotate(-8)">
-        <polygon points="0,4 64,0 60,30 -4,34" fill="#0A0A0E" stroke="#E60012" stroke-width="2.2"/>
-        <text x="30" y="23" text-anchor="middle" font-family="'Consolas',monospace" font-weight="900" font-size="18" fill="#FFFFFF">&lt;/&gt;</text>
-      </g>
+      <!-- Nose & confident anime smirk -->
+      <path d="M163,103 L161,109 L164,110" fill="none" stroke="#09090D" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M154,121 Q164,125 173,119" fill="none" stroke="#09090D" stroke-width="2" stroke-linecap="round"/>
     </g>
 
-    <!-- Far-Right Clean Geometric Logo Mark (M // 131) -->
-    <g transform="translate(975, 58)">
-      <!-- Jagged star/shield backing -->
-      <polygon points="75,0 148,22 132,102 68,136 8,92 22,18" fill="#E60012" opacity="0.22"/>
-      <polygon points="72,10 136,28 122,98 66,124 18,86 30,26" fill="#0A0A0E" stroke="#FFFFFF" stroke-width="3"/>
-      <!-- Sharp stylized M monogram -->
-      <path d="M40,92 L46,44 L66,44 L76,70 L88,44 L108,44 L102,92 L87,92 L90,64 L78,88 L68,88 L59,64 L55,92 Z" fill="#FFFFFF"/>
-      <polygon points="76,70 88,44 96,44 82,78" fill="#E60012"/>
-      <!-- Label strip -->
-      <g transform="translate(18, 108) rotate(-4)">
-        <rect x="0" y="0" width="116" height="22" fill="#E60012" stroke="#0A0A0E" stroke-width="2"/>
-        <text x="58" y="15" text-anchor="middle" font-family="'Arial Black',sans-serif" font-weight="900" font-size="11.5" letter-spacing="2.2" fill="#FFFFFF">M131 • DEV</text>
-      </g>
+    <!-- Far-Right Sleek Calligraphic Monogram Mark (NO brutalist box) -->
+    <g transform="translate(1010, 74)">
+      <!-- Subtle crimson crescent arc -->
+      <path d="M68,8 A56,56 0 1,1 20,96" fill="none" stroke="#E60012" stroke-width="3" stroke-linecap="round"/>
+      <path d="M74,16 A48,48 0 0,1 112,64" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+      <!-- Fluid stylized M mark -->
+      <path d="M26,88 L36,34 L50,34 L63,66 L78,34 L92,34 L84,88 L73,88 L78,52 L65,82 L57,82 L47,52 L38,88 Z" fill="#FFFFFF"/>
+      <path d="M63,66 L78,34 L85,34 L68,74 Z" fill="#E60012"/>
+      <!-- Minimal tracking label -->
+      <text x="58" y="114" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-weight="700" font-size="11" letter-spacing="4" fill="#E5E7EB">M131</text>
     </g>
-
-    <!-- Crisp outer border -->
-    <rect x="1.5" y="1.5" width="1197" height="257" rx="9" ry="9" fill="none" stroke="#E60012" stroke-width="3"/>
   </g>
 </svg>
