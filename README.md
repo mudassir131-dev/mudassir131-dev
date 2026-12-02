@@ -10,15 +10,15 @@
 
 <br/>
 
-<img align="left" src="./assets/ghost-glitch.svg" width="260" alt="Ghost Glitch Scanning Graphic" />
+<p align="center">
+  <img src="./assets/ghost-glitch.svg" width="260" alt="Ghost Glitch Scanning Graphic" />
+</p>
 
-<br/><br/><br/><br/>
+<h3 align="center">𝖂𝖍𝖔 𝕬𝖒 𝕴?</h3>
 
-<h3 align="center">Who Am I?</h3>
-
-21-year-old full-stack developer with 1+ years of experience in web development and web design. I am currently studying Information Technology at Kashmir Government Polytechnic College, Srinagar, and I also contribute to open-source projects on GitHub. I enjoy building clean, responsive, and user-friendly websites that combine strong design with reliable functionality.
-
-<br clear="left"/>
+<p align="center">
+  21-𝖞𝖊𝖆𝖗-𝖔𝖑𝖉 𝖋𝖚𝖑𝖑-𝖘𝖙𝖆𝖈𝖐 𝖉𝖊𝖛𝖊𝖑𝖔𝖕𝖊𝖗 𝖜𝖎𝖙𝖍 1+ 𝖞𝖊𝖆𝖗𝖘 𝖔𝖋 𝖊𝖝𝖕𝖊𝖗𝖎𝖊𝖓𝖈𝖊 𝖎𝖓 𝖜𝖊𝖇 𝖉𝖊𝖛𝖊𝖑𝖔𝖕𝖒𝖊𝖓𝖙 𝖆𝖓𝖉 𝖜𝖊𝖇 𝖉𝖊𝖘𝖎𝖌𝖓. 𝕴 𝖆𝖒 𝖈𝖚𝖗𝖗𝖊𝖓𝖙𝖑𝖞 𝖘𝖙𝖚𝖉𝖞𝖎𝖓𝖌 𝕴𝖓𝖋𝖔𝖗𝖒𝖆𝖙𝖎𝖔𝖓 𝕿𝖊𝖈𝖍𝖓𝖔𝖑𝖔𝖌𝖞 𝖆𝖙 𝕶𝖆𝖘𝖍𝖒𝖎𝖗 𝕲𝖔𝖛𝖊𝖗𝖓𝖒𝖊𝖓𝖙 𝕻𝖔𝖑𝖞𝖙𝖊𝖈𝖍𝖓𝖎𝖈 𝕮𝖔𝖑𝖑𝖊𝖌𝖊, 𝕾𝖗𝖎𝖓𝖆𝖌𝖆𝖗, 𝖆𝖓𝖉 𝕴 𝖆𝖑𝖘𝖔 𝖈𝖔𝖓𝖙𝖗𝖎𝖇𝖚𝖙𝖊 𝖙𝖔 𝖔𝖕𝖊𝖓-𝖘𝖔𝖚𝖗𝖈𝖊 𝖕𝖗𝖔𝖏𝖊𝖈𝖙𝖘 𝖔𝖓 𝕲𝖎𝖙𝕳𝖚𝖇. 𝕴 𝖊𝖓𝖏𝖔𝖞 𝖇𝖚𝖎𝖑𝖉𝖎𝖓𝖌 𝖈𝖑𝖊𝖆𝖓, 𝖗𝖊𝖘𝖕𝖔𝖓𝖘𝖎𝖛𝖊, 𝖆𝖓𝖉 𝖚𝖘𝖊𝖗-𝖋𝖗𝖎𝖊𝖓𝖉𝖑𝖞 𝖜𝖊𝖇𝖘𝖎𝖙𝖊𝖘 𝖙𝖍𝖆𝖙 𝖈𝖔𝖒𝖇𝖎𝖓𝖊 𝖘𝖙𝖗𝖔𝖓𝖌 𝖉𝖊𝖘𝖎𝖌𝖓 𝖜𝖎𝖙𝖍 𝖗𝖊𝖑𝖎𝖆𝖇𝖑𝖊 𝖋𝖚𝖓𝖈𝖙𝖎𝖔𝖓𝖆𝖑𝖎𝖙𝖞.
+</p>
 
 <br/>
 
