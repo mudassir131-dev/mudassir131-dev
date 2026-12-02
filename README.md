@@ -40,7 +40,7 @@
 
 <br/>
 
-<img align="right" src="./assets/gothic-knife.svg" width="155" alt="Monochrome Ornate Gothic Knife" />
+<img align="right" src="./assets/gothic-rifle.svg" width="210" alt="Ornate Gothic Rifle" />
 
 > **Caution**
 >
