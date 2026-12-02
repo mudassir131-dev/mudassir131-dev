@@ -24,11 +24,7 @@
 
 <h3 align="center">Who Am I?</h3>
 
-I am a **21-year-old full-stack developer** with **1+ years of experience** in **web development** and **web design**. I am currently studying `Information Technology` at **Kashmir Government Polytechnic College, Srinagar**, and I also contribute to **open-source projects** on **GitHub**. I enjoy building **clean, responsive, and user-friendly websites** that combine strong design with reliable functionality.
-
-With **Elkhalida Studios**, I craft **premium websites** and **modern digital experiences** that pair bold visual identity with fast, production-grade engineering. I enjoy bridging **frontend creativity**—sharp interfaces, smooth motion, and responsive layouts—with **backend reliability** and clean, maintainable architecture.
-
-Beyond the web, I am actively expanding into **mobile development** with `Kotlin` and `Flutter`, building intuitive applications that feel cohesive across every screen. Driven by continuous learning and real-world problem solving, I focus on shipping digital products that look distinctive and perform effortlessly.
+21-year-old full-stack developer with 1+ years of experience in web development and web design. I am currently studying Information Technology at Kashmir Government Polytechnic College, Srinagar, and I also contribute to open-source projects on GitHub. I enjoy building clean, responsive, and user-friendly websites that combine strong design with reliable functionality.
 
 <br clear="left"/>
 
