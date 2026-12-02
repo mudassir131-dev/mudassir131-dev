@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/ghost-banner-clean.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/ghost-banner-light.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/ghost-banner-light-v2.svg" />
     <img src="./assets/ghost-banner-clean.svg" width="100%" alt="مــدثــر" />
   </picture>
 </p>
