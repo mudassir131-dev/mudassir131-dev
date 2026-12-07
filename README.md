@@ -70,3 +70,13 @@
     <img src="./assets/stack-spider-dark.svg" width="100%" alt="My Tech Stack" />
   </picture>
 </p>
+
+<p align="center">
+  <a href="https://github.com/mudassir131-dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-boxes-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-boxes-light.svg" />
+      <img src="./assets/contrib-boxes-dark.svg" width="100%" alt="GitHub Contribution Boxes" />
+    </picture>
+  </a>
+</p>
