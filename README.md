@@ -56,9 +56,9 @@
 <p align="center">
   <a href="https://github.com/mudassir131-dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mudassir131-dev&bg_color=00000000&color=D4D4D8&line=F4F4F5&point=FFFFFF&area=true&area_color=3F3F46&hide_title=true&hide_border=true" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mudassir131-dev&bg_color=00000000&color=27272A&line=09090B&point=09090B&area=true&area_color=A1A1AA&hide_title=true&hide_border=true" />
-      <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mudassir131-dev&bg_color=00000000&color=D4D4D8&line=F4F4F5&point=FFFFFF&area=true&area_color=3F3F46&hide_title=true&hide_border=true" width="100%" alt="Mudassir GitHub Contribution Graph" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-graph-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/activity-graph-light.svg" />
+      <img src="./assets/activity-graph-dark.svg" width="100%" alt="Mudassir GitHub Contribution Graph" />
     </picture>
   </a>
 </p>

@@ -27,7 +27,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/contrib-boxes-dark-v2.svg assets/contrib-boxes-light-v2.svg
+          git add assets/contrib-boxes-dark-v2.svg assets/contrib-boxes-light-v2.svg assets/activity-graph-dark.svg assets/activity-graph-light.svg
           if ! git diff --staged --quiet; then
             git commit -m "Update live GitHub contribution boxes"
             git push
