@@ -177,7 +177,7 @@
   <rect class="c0" x="378" y="78" width="12" height="12" rx="2.5" ry="2.5"/>
   <rect class="c0" x="378" y="94" width="12" height="12" rx="2.5" ry="2.5"/>
   <rect class="c0" x="378" y="110" width="12" height="12" rx="2.5" ry="2.5"/>
-  <rect class="c1" x="394" y="14" width="12" height="12" rx="2.5" ry="2.5" style="animation-delay:0s"/>
+  <rect class="c1" x="394" y="14" width="12" height="12" rx="2.5" ry="2.5" style="animation-delay:0.0s"/>
   <rect class="c0" x="394" y="30" width="12" height="12" rx="2.5" ry="2.5"/>
   <rect class="c1" x="394" y="46" width="12" height="12" rx="2.5" ry="2.5" style="animation-delay:0.028s"/>
   <rect class="c1" x="394" y="62" width="12" height="12" rx="2.5" ry="2.5" style="animation-delay:0.056s"/>
@@ -395,5 +395,5 @@
   <rect class="c0" x="874" y="94" width="12" height="12" rx="2.5" ry="2.5"/>
   <rect class="c0" x="874" y="110" width="12" height="12" rx="2.5" ry="2.5"/>
   <rect class="c1" x="890" y="14" width="12" height="12" rx="2.5" ry="2.5" style="animation-delay:3.864s"/>
-  <rect class="c0" x="890" y="30" width="12" height="12" rx="2.5" ry="2.5"/>
+  <rect class="c1" x="890" y="30" width="12" height="12" rx="2.5" ry="2.5" style="animation-delay:3.892s"/>
 </svg>
