@@ -65,18 +65,18 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-spider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-spider-light.svg" />
-    <img src="./assets/stack-spider-dark.svg" width="100%" alt="My Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-clean-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-clean-light.svg" />
+    <img src="./assets/stack-clean-dark.svg" width="100%" alt="My Tech Stack" />
   </picture>
 </p>
 
 <p align="center">
   <a href="https://github.com/mudassir131-dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-boxes-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-boxes-light.svg" />
-      <img src="./assets/contrib-boxes-dark.svg" width="100%" alt="GitHub Contribution Boxes" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-boxes-dark-v2.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-boxes-light-v2.svg" />
+      <img src="./assets/contrib-boxes-dark-v2.svg" width="100%" alt="GitHub Contribution Boxes" />
     </picture>
   </a>
 </p>
