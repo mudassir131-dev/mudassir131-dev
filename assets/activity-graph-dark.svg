@@ -52,43 +52,43 @@
   <text x="60" y="112.8" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">24</text>
   <text x="60" y="68.4" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">32</text>
   <text x="60" y="24.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">40</text>
-  <text x="70.0" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">15</text>
-  <text x="98.8" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">16</text>
-  <text x="127.6" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">17</text>
-  <text x="156.4" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">18</text>
-  <text x="185.2" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">19</text>
-  <text x="214.0" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">20</text>
-  <text x="242.8" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">21</text>
-  <text x="271.6" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">22</text>
-  <text x="300.4" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">23</text>
-  <text x="329.2" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">24</text>
-  <text x="358.0" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">25</text>
-  <text x="386.8" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">26</text>
-  <text x="415.6" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">27</text>
-  <text x="444.4" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">28</text>
-  <text x="473.2" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">29</text>
-  <text x="502.0" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">30</text>
-  <text x="530.8" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">1</text>
-  <text x="559.6" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">2</text>
-  <text x="588.4" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">3</text>
-  <text x="617.2" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">4</text>
-  <text x="646.0" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">5</text>
-  <text x="674.8" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">6</text>
-  <text x="703.6" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">7</text>
-  <text x="732.4" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">8</text>
-  <text x="761.2" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">9</text>
-  <text x="790.0" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">10</text>
-  <text x="818.8" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">11</text>
-  <text x="847.6" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">12</text>
-  <text x="876.4" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">13</text>
-  <text x="905.2" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">14</text>
-  <text x="934.0" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">15</text>
+  <text x="70.0" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">16</text>
+  <text x="98.8" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">17</text>
+  <text x="127.6" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">18</text>
+  <text x="156.4" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">19</text>
+  <text x="185.2" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">20</text>
+  <text x="214.0" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">21</text>
+  <text x="242.8" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">22</text>
+  <text x="271.6" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">23</text>
+  <text x="300.4" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">24</text>
+  <text x="329.2" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">25</text>
+  <text x="358.0" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">26</text>
+  <text x="386.8" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">27</text>
+  <text x="415.6" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">28</text>
+  <text x="444.4" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">29</text>
+  <text x="473.2" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">30</text>
+  <text x="502.0" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">1</text>
+  <text x="530.8" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">2</text>
+  <text x="559.6" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">3</text>
+  <text x="588.4" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">4</text>
+  <text x="617.2" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">5</text>
+  <text x="646.0" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">6</text>
+  <text x="674.8" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">7</text>
+  <text x="703.6" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">8</text>
+  <text x="732.4" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">9</text>
+  <text x="761.2" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">10</text>
+  <text x="790.0" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">11</text>
+  <text x="818.8" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">12</text>
+  <text x="847.6" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">13</text>
+  <text x="876.4" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">14</text>
+  <text x="905.2" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">15</text>
+  <text x="934.0" y="260" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#A1A1AA">16</text>
   <text x="20" y="131.0" text-anchor="middle" transform="rotate(-90 20 131.0)" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#A1A1AA">Contributions</text>
   <text x="502.0" y="282" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#A1A1AA">Days</text>
 
   <!-- Area & Smooth Curve -->
-  <path d="M 70.0,242.0 C 74.8,242 89.2,242 98.8,242.0 C 108.4,242 118.0,242 127.6,242.0 C 137.2,242 146.8,242 156.4,242.0 C 166.0,242 175.6,242 185.2,242.0 C 194.8,242 204.4,242 214.0,242.0 C 223.6,242 233.2,242 242.8,242.0 C 252.4,242 262.0,242 271.6,242.0 C 281.2,242 290.8,242 300.4,242.0 C 310.0,240.15 319.6,230.9 329.2,230.9 C 338.8,230.9 348.4,240.15 358.0,242.0 C 367.6,242 377.2,242 386.8,242.0 C 396.4,242 406.0,242 415.6,242.0 C 425.2,242 434.8,242 444.4,242.0 C 454.0,242 463.6,242 473.2,242.0 C 482.8,242 492.4,242 502.0,242.0 C 511.6,240.15 521.2,242 530.8,230.9 C 540.4,195.75 550.0,31.1 559.6,31.1 C 569.2,31.1 578.8,195.75 588.4,230.9 C 598.0,242 607.6,240.15 617.2,242.0 C 626.8,242 636.4,242 646.0,242.0 C 655.6,241.07 665.2,241.07 674.8,236.45 C 684.4,231.82 694.0,213.32 703.6,214.25 C 713.2,215.18 722.8,240.15 732.4,242.0 C 742.0,242 751.6,225.35 761.2,225.35 C 770.8,225.35 780.4,240.15 790.0,242.0 C 799.6,242 809.2,236.45 818.8,236.45 C 828.4,236.45 838.0,241.07 847.6,242.0 C 857.2,242 866.8,242 876.4,242.0 C 886.0,242 895.6,242 905.2,242.0 C 914.8,242 929.2,242 934.0,242.0 L 934.0,242 L 70.0,242 Z" fill="url(#areaFade)"/>
-  <path d="M 70.0,242.0 C 74.8,242 89.2,242 98.8,242.0 C 108.4,242 118.0,242 127.6,242.0 C 137.2,242 146.8,242 156.4,242.0 C 166.0,242 175.6,242 185.2,242.0 C 194.8,242 204.4,242 214.0,242.0 C 223.6,242 233.2,242 242.8,242.0 C 252.4,242 262.0,242 271.6,242.0 C 281.2,242 290.8,242 300.4,242.0 C 310.0,240.15 319.6,230.9 329.2,230.9 C 338.8,230.9 348.4,240.15 358.0,242.0 C 367.6,242 377.2,242 386.8,242.0 C 396.4,242 406.0,242 415.6,242.0 C 425.2,242 434.8,242 444.4,242.0 C 454.0,242 463.6,242 473.2,242.0 C 482.8,242 492.4,242 502.0,242.0 C 511.6,240.15 521.2,242 530.8,230.9 C 540.4,195.75 550.0,31.1 559.6,31.1 C 569.2,31.1 578.8,195.75 588.4,230.9 C 598.0,242 607.6,240.15 617.2,242.0 C 626.8,242 636.4,242 646.0,242.0 C 655.6,241.07 665.2,241.07 674.8,236.45 C 684.4,231.82 694.0,213.32 703.6,214.25 C 713.2,215.18 722.8,240.15 732.4,242.0 C 742.0,242 751.6,225.35 761.2,225.35 C 770.8,225.35 780.4,240.15 790.0,242.0 C 799.6,242 809.2,236.45 818.8,236.45 C 828.4,236.45 838.0,241.07 847.6,242.0 C 857.2,242 866.8,242 876.4,242.0 C 886.0,242 895.6,242 905.2,242.0 C 914.8,242 929.2,242 934.0,242.0" fill="none" stroke="#F4F4F5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 70.0,242.0 C 74.8,242 89.2,242 98.8,242.0 C 108.4,242 118.0,242 127.6,242.0 C 137.2,242 146.8,242 156.4,242.0 C 166.0,242 175.6,242 185.2,242.0 C 194.8,242 204.4,242 214.0,242.0 C 223.6,242 233.2,242 242.8,242.0 C 252.4,242 262.0,242 271.6,242.0 C 281.2,240.15 290.8,230.9 300.4,230.9 C 310.0,230.9 319.6,240.15 329.2,242.0 C 338.8,242 348.4,242 358.0,242.0 C 367.6,242 377.2,242 386.8,242.0 C 396.4,242 406.0,242 415.6,242.0 C 425.2,242 434.8,242 444.4,242.0 C 454.0,242 463.6,242 473.2,242.0 C 482.8,240.15 492.4,242 502.0,230.9 C 511.6,195.75 521.2,31.1 530.8,31.1 C 540.4,31.1 550.0,195.75 559.6,230.9 C 569.2,242 578.8,240.15 588.4,242.0 C 598.0,242 607.6,242 617.2,242.0 C 626.8,241.07 636.4,241.07 646.0,236.45 C 655.6,231.82 665.2,213.32 674.8,214.25 C 684.4,215.18 694.0,240.15 703.6,242.0 C 713.2,242 722.8,225.35 732.4,225.35 C 742.0,225.35 751.6,240.15 761.2,242.0 C 770.8,242 780.4,236.45 790.0,236.45 C 799.6,236.45 809.2,241.07 818.8,242.0 C 828.4,242 838.0,242 847.6,242.0 C 857.2,242 866.8,242 876.4,242.0 C 886.0,238.3 895.6,219.8 905.2,219.8 C 914.8,219.8 929.2,238.3 934.0,242.0 L 934.0,242 L 70.0,242 Z" fill="url(#areaFade)"/>
+  <path d="M 70.0,242.0 C 74.8,242 89.2,242 98.8,242.0 C 108.4,242 118.0,242 127.6,242.0 C 137.2,242 146.8,242 156.4,242.0 C 166.0,242 175.6,242 185.2,242.0 C 194.8,242 204.4,242 214.0,242.0 C 223.6,242 233.2,242 242.8,242.0 C 252.4,242 262.0,242 271.6,242.0 C 281.2,240.15 290.8,230.9 300.4,230.9 C 310.0,230.9 319.6,240.15 329.2,242.0 C 338.8,242 348.4,242 358.0,242.0 C 367.6,242 377.2,242 386.8,242.0 C 396.4,242 406.0,242 415.6,242.0 C 425.2,242 434.8,242 444.4,242.0 C 454.0,242 463.6,242 473.2,242.0 C 482.8,240.15 492.4,242 502.0,230.9 C 511.6,195.75 521.2,31.1 530.8,31.1 C 540.4,31.1 550.0,195.75 559.6,230.9 C 569.2,242 578.8,240.15 588.4,242.0 C 598.0,242 607.6,242 617.2,242.0 C 626.8,241.07 636.4,241.07 646.0,236.45 C 655.6,231.82 665.2,213.32 674.8,214.25 C 684.4,215.18 694.0,240.15 703.6,242.0 C 713.2,242 722.8,225.35 732.4,225.35 C 742.0,225.35 751.6,240.15 761.2,242.0 C 770.8,242 780.4,236.45 790.0,236.45 C 799.6,236.45 809.2,241.07 818.8,242.0 C 828.4,242 838.0,242 847.6,242.0 C 857.2,242 866.8,242 876.4,242.0 C 886.0,238.3 895.6,219.8 905.2,219.8 C 914.8,219.8 929.2,238.3 934.0,242.0" fill="none" stroke="#F4F4F5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 
   <!-- Data Points -->
   <circle cx="70.0" cy="242.0" r="3.5" fill="#FFFFFF"/>
@@ -99,27 +99,27 @@
   <circle cx="214.0" cy="242.0" r="3.5" fill="#FFFFFF"/>
   <circle cx="242.8" cy="242.0" r="3.5" fill="#FFFFFF"/>
   <circle cx="271.6" cy="242.0" r="3.5" fill="#FFFFFF"/>
-  <circle cx="300.4" cy="242.0" r="3.5" fill="#FFFFFF"/>
-  <circle cx="329.2" cy="230.9" r="3.5" fill="#FFFFFF"/>
+  <circle cx="300.4" cy="230.9" r="3.5" fill="#FFFFFF"/>
+  <circle cx="329.2" cy="242.0" r="3.5" fill="#FFFFFF"/>
   <circle cx="358.0" cy="242.0" r="3.5" fill="#FFFFFF"/>
   <circle cx="386.8" cy="242.0" r="3.5" fill="#FFFFFF"/>
   <circle cx="415.6" cy="242.0" r="3.5" fill="#FFFFFF"/>
   <circle cx="444.4" cy="242.0" r="3.5" fill="#FFFFFF"/>
   <circle cx="473.2" cy="242.0" r="3.5" fill="#FFFFFF"/>
-  <circle cx="502.0" cy="242.0" r="3.5" fill="#FFFFFF"/>
-  <circle cx="530.8" cy="230.9" r="3.5" fill="#FFFFFF"/>
-  <circle cx="559.6" cy="31.1" r="3.5" fill="#FFFFFF"/>
-  <circle cx="588.4" cy="230.9" r="3.5" fill="#FFFFFF"/>
+  <circle cx="502.0" cy="230.9" r="3.5" fill="#FFFFFF"/>
+  <circle cx="530.8" cy="31.1" r="3.5" fill="#FFFFFF"/>
+  <circle cx="559.6" cy="230.9" r="3.5" fill="#FFFFFF"/>
+  <circle cx="588.4" cy="242.0" r="3.5" fill="#FFFFFF"/>
   <circle cx="617.2" cy="242.0" r="3.5" fill="#FFFFFF"/>
-  <circle cx="646.0" cy="242.0" r="3.5" fill="#FFFFFF"/>
-  <circle cx="674.8" cy="236.45" r="3.5" fill="#FFFFFF"/>
-  <circle cx="703.6" cy="214.25" r="3.5" fill="#FFFFFF"/>
-  <circle cx="732.4" cy="242.0" r="3.5" fill="#FFFFFF"/>
-  <circle cx="761.2" cy="225.35" r="3.5" fill="#FFFFFF"/>
-  <circle cx="790.0" cy="242.0" r="3.5" fill="#FFFFFF"/>
-  <circle cx="818.8" cy="236.45" r="3.5" fill="#FFFFFF"/>
+  <circle cx="646.0" cy="236.45" r="3.5" fill="#FFFFFF"/>
+  <circle cx="674.8" cy="214.25" r="3.5" fill="#FFFFFF"/>
+  <circle cx="703.6" cy="242.0" r="3.5" fill="#FFFFFF"/>
+  <circle cx="732.4" cy="225.35" r="3.5" fill="#FFFFFF"/>
+  <circle cx="761.2" cy="242.0" r="3.5" fill="#FFFFFF"/>
+  <circle cx="790.0" cy="236.45" r="3.5" fill="#FFFFFF"/>
+  <circle cx="818.8" cy="242.0" r="3.5" fill="#FFFFFF"/>
   <circle cx="847.6" cy="242.0" r="3.5" fill="#FFFFFF"/>
   <circle cx="876.4" cy="242.0" r="3.5" fill="#FFFFFF"/>
-  <circle cx="905.2" cy="242.0" r="3.5" fill="#FFFFFF"/>
+  <circle cx="905.2" cy="219.8" r="3.5" fill="#FFFFFF"/>
   <circle cx="934.0" cy="242.0" r="3.5" fill="#FFFFFF"/>
 </svg>
